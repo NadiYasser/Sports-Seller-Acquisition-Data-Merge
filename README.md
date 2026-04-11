@@ -5,6 +5,10 @@ An automated data engineering project designed to merge the analytics of a newly
 ## 📌 Project Overview
 The goal of this project was to unify disparate data sources after a corporate acquisition. By leveraging **Databricks Lakehouse** and **AWS**, I built a scalable pipeline that handles both massive historical backfills and daily incremental updates, culminating in a centralized "Enterprise Gold" layer for executive reporting.
 
+
+<p align="center">
+  <img src="dashboard_overview.png" width="800">
+</p>
 ## 🏗️ Architecture & Workflow
 The project follows the **Medallion Architecture** to ensure data quality and governance:
 
@@ -20,6 +24,9 @@ The project follows the **Medallion Architecture** to ensure data quality and go
     * **Gold (Child):** Aggregated business-level data specific to the new entity.
     * **Gold (Parent/Enterprise):** The final merge where child data is integrated into the parent company’s enterprise-level datasets.
 4.  **Governance:** Managed entirely via **Unity Catalog** for fine-grained access control and lineage.
+<p align="center">
+  <img src="pipline_architecture.png" width="800">
+</p>
 
 ## 📊 Business Value
 * **Unified Analytics:** Created a single source of truth for the parent company.
